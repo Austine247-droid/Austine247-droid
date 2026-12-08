@@ -9,58 +9,64 @@
 </h1>
 
 
-## A young, dynamic, result-oriented, and experienced **front-end engineer** interested in solving complex problems with modern frameworks like React, TypeScript, and React Native.
+## 🛡️ Cybersecurity Analyst | SOC Analyst | SIEM & Threat Detection
 
+A cybersecurity professional focused on **Security Operations, Threat Detection, Incident Response, and Security Monitoring**. Experienced in working with security tools and technologies to monitor endpoints, analyse security events, investigate suspicious activities, and develop detection rules.
 
-- 💬 Ask me about **Software Development** [here](ugberaeseoa@gmail.com)**
+Passionate about identifying security threats, strengthening system security, and helping organisations protect their infrastructure through proactive monitoring and incident analysis.
+
+- 🔍 **SOC Operations:** Security Monitoring, Alert Analysis, Threat Hunting, and Incident Investigation.
+- 🛡️ **SIEM:** Wazuh, Log Analysis, Custom Detection Rules, and Security Event Correlation.
+- 🐧 **Linux Security:** Linux Administration, Auditd, Sysmon for Linux, and File Integrity Monitoring (FIM).
+- 🌐 **Network Security:** TCP/IP, Wireshark, Nmap, and Network Traffic Analysis.
+- 🚨 **Threat Detection:** MITRE ATT&CK, Authentication Monitoring, Privilege Escalation Detection, and Persistence Detection.
+- ⚔️ **Security Testing:** Vulnerability Assessment and Controlled Attack Simulation.
+
+- 💬 Ask me about **SOC Operations, Wazuh, SIEM, Threat Detection, Linux Security, and Incident Response.**
+- 📧 Reach me at **ugberaeseoa@gmail.com**
 
 <br>
 
 <div align="center">
-  <a href="ugberaeseo@gmail.com">
+  <a href="mailto:ugberaeseoa@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
-  <a href="www.linkedin.com/in/augustine-ugberaese-223692162" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  <a href="https://www.linkedin.com/in/augustine-ugberaese-223692162" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
 
 <hr>
-
 
 ## 🛠️ Languages and Tools
 
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vercel" />
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,redux,ts,git,figma,vite,threejs,py,pytorch" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,aws,python,bash,powershell" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+</p>
+
+### 🔐 Cybersecurity Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Auditd-Linux%20Auditing-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sysmon-Endpoint%20Monitoring-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge" />
 </p>
 
 <hr>
 
+## 🎓 Certifications & Professional Development
 
-## ⚡️ Stats
+### 🤖 ALX AI Starter Kit
+<img src="https://github.com/Ambitiousdude/Ambitiousdude/blob/main/113-alx-ai-starter-kit-certificate-augustine-ugberaese%20(1).png" alt="ALX AI Starter Kit Certificate" width="600">
 
-<br>
-
-  
-<div align=center>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=Austine247-droid&theme=transparent&count_private=true&show_icons=true&rank_icon=github&locale=en" alt="Augustine's GitHub Stats" />
-</div>
-
-<div align=center>
- <img width=325 src="https://github-readme-stats.vercel.app/api/top-langs?username=Austine247-droid&theme=transparent&layout=donut&hide=css&langs_count=8&border_radius=10&show_icons=true&locale=en" alt="Augustine's Most Used Languages" />
-</div>
-
+### 💻 ALX Software Engineering
+<img src="https://github.com/Ambitiousdude/Ambitiousdude/blob/main/28-introduction-to-swe-0623-certificate-augustine-ugberaese%20(1).png" alt="ALX Software Engineering Certificate" width="600">
 
 <hr>
-
-## 💼💼 My Certifications
-### ALX AI starter Kit  | ALX Software Engineering
-
-<img src="https://github.com/Ambitiousdude/Ambitiousdude/blob/main/113-alx-ai-starter-kit-certificate-augustine-ugberaese%20(1).png" alt="Banner of a developer sitting in front of a desk">
-<img src="https://github.com/Ambitiousdude/Ambitiousdude/blob/main/28-introduction-to-swe-0623-certificate-augustine-ugberaese%20(1).png" alt="Banner of a developer sitting in front of a desk">
-
-
-
